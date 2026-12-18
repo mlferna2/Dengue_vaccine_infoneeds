@@ -1,0 +1,15 @@
+query,search_interest,change,audience,code_auto,code_manual,notes,code_final,agree
+vacuna contra dengue,100,-10%,Spanish (US),GENERIC,EXISTENCE,Generic vaccine search; coded EXISTENCE under U.S. context rule (see codebook).,EXISTENCE,FALSE
+vacuna para dengue,96,9%,Spanish (US),GENERIC,EXISTENCE,Generic vaccine search; coded EXISTENCE under U.S. context rule (see codebook).,EXISTENCE,FALSE
+vacuna contra el dengue,88,-20%,Spanish (US),GENERIC,EXISTENCE,Generic vaccine search; coded EXISTENCE under U.S. context rule (see codebook).,EXISTENCE,FALSE
+vacuna para el dengue,71,-20%,Spanish (US),GENERIC,EXISTENCE,Generic vaccine search; coded EXISTENCE under U.S. context rule (see codebook).,EXISTENCE,FALSE
+vacuna del dengue,55,-20%,Spanish (US),GENERIC,EXISTENCE,Generic vaccine search; coded EXISTENCE under U.S. context rule (see codebook).,EXISTENCE,FALSE
+vacuna dengue argentina,40,Breakout,Spanish (US),LOCATION,EXISTENCE,Read as: is a vaccine available in Argentina? Coded EXISTENCE (could also be AVAILABILITY).,EXISTENCE,FALSE
+hay vacuna para el dengue,26,-10%,Spanish (US),EXISTENCE,EXISTENCE,NA,EXISTENCE,TRUE
+dengue vaccine,20,-10%,Spanish (US),GENERIC,EXISTENCE,English query within Spanish set. Coded EXISTENCE under U.S. context rule.,EXISTENCE,FALSE
+hay vacuna contra el dengue,13,30%,Spanish (US),EXISTENCE,EXISTENCE,NA,EXISTENCE,TRUE
+que es el dengue,8,Breakout,Spanish (US),DISEASE,DISEASE,NA,DISEASE,TRUE
+vacuna contra el dengue para adultos,6,Breakout,Spanish (US),ELIGIBILITY,ELIGIBILITY,NA,ELIGIBILITY,TRUE
+vacuna dengue caba,6,Breakout,Spanish (US),LOCATION,LOCATION,NA,LOCATION,TRUE
+existe vacuna para el dengue,5,Breakout,Spanish (US),EXISTENCE,EXISTENCE,NA,EXISTENCE,TRUE
+vacuna contra el dengue en argentina,4,Breakout,Spanish (US),LOCATION,LOCATION,NA,LOCATION,TRUE

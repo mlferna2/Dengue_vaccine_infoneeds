@@ -1,0 +1,5 @@
+code_final,n_queries,total_interest,examples
+EXISTENCE,10,514,vacuna contra dengue; vacuna para dengue
+LOCATION,2,10,vacuna dengue caba; vacuna contra el dengue en argentina
+DISEASE,1,8,que es el dengue
+ELIGIBILITY,1,6,vacuna contra el dengue para adultos
